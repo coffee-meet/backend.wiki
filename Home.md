@@ -1,4 +1,4 @@
-### 📖 backend 문서화
+# 📖 backend 문서화
 - [API 명세](https://github.com/coffee-meet/backend/wiki/API-%EB%AA%85%EC%84%B8)
 - [ERD 설계](https://github.com/coffee-meet/backend/wiki/ERD-%EC%84%A4%EA%B3%84)
 - [기술 문서화](https://github.com/coffee-meet/backend/wiki/%EA%B8%B0%EC%88%A0-%EB%AC%B8%EC%84%9C%ED%99%94)
